@@ -1,6 +1,6 @@
 cask "sennit" do
-  version "1.0.47"
-  sha256 "4169e785c5d5d66a7bea5d3fc3dc03acb30c5717f3474bac8ba12cfbf1620c1c"
+  version "1.0.48"
+  sha256 "daf04142e63a0096a1d95a66550c2d1a74f463c065106c39b5a00bfe63a2915c"
 
   url "https://github.com/bostrot/sennit/releases/download/v#{version}/Sennit-#{version}-macos.zip"
   name "Sennit"
